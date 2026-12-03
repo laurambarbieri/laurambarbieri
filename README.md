@@ -1,7 +1,6 @@
 ## Olá! 👋
 
-<!--
-**🎓 Estudante de Segurança da Informação na FATEC São Caetano do Sul.
+🎓 Estudante de Segurança da Informação na FATEC São Caetano do Sul.
 
 Tenho interesse em Cibersegurança, principalmente nas áreas de Governança, Riscos e Compliance (GRC), Gestão de Riscos e Segurança Defensiva (Blue Team).
 
@@ -95,18 +94,4 @@ This profile brings together academic projects, practical studies and research r
 
 📫 Contact
 
-LinkedIn: www.linkedin.com/in/laura-martins-barbieri-0a68b2351
-
-** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn: www.linkedin.com/in/laura-martins-barbieri-0a68b2351##
